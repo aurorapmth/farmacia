@@ -1,0 +1,39 @@
+body {
+    background: linear-gradient(135deg, #7da4ff, #c4f49f, #6ea6ff);
+    background-size: cover;
+}
+.card {
+    font-size: 1.1rem;
+}
+
+.login-card {
+    width: 100px;
+    background: #ffffffcc;
+    backdrop-filter: blur(6px);
+}
+
+.login-card h3 {
+    font-weight: 700;
+}
+
+.btn-primary {
+    background-color: #edc730;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #e8eaf3;
+}
+
+.form-control {
+    border-radius: 10px;
+
+
+
+}
+
+.login-logo {
+    width: 300px;
+    height: auto;
+    margin-bottom: 10px;
+}

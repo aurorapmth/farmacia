@@ -1,0 +1,88 @@
+/* ============================
+   ESTILO GENERAL
+   ============================ */
+body {
+    background-color: #f8f9fa;
+}
+
+/* ============================
+   TABLA CON SCROLL
+   ============================ */
+.tabla-contenedor {
+    max-height: 450px;      /* scroll vertical */
+    overflow-y: auto;
+    overflow-x: auto;       /* scroll horizontal */
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+/* Tabla personalizada */
+.table {
+    margin: 0;
+    white-space: nowrap;   /* evita que se rompa */
+    font-size: 15px;
+}
+
+/* Cabecera */
+.table thead th {
+    background-color: #343a40 !important;
+    color: white !important;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+/* Hover */
+.table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* ============================
+   PAGINACIÓN
+   ============================ */
+.pagination {
+    margin-top: 15px;
+}
+
+.pagination .page-item .page-link {
+    padding: 8px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.pagination .page-item.disabled .page-link {
+    opacity: 0.5;
+}
+
+/* ============================
+   SELECTOR DE REGISTROS
+   ============================ */
+.selector-registros {
+    max-width: 200px;
+    margin: 10px auto;
+    font-size: 14px;
+}
+
+/* ============================
+   CARD
+   ============================ */
+.card-container {
+    border-radius: 8px;
+    padding: 20px;
+}
+
+
+.tabla-scroll {
+    max-height: 400px;
+    overflow-y: scroll;
+    overflow-x: scroll;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+}
+
+
